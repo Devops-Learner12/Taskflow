@@ -2,6 +2,10 @@
 
 TaskFlow is a responsive single-page task manager built with React and Vite. It lets users add, organize, edit, complete, filter, and delete tasks while saving task data in the browser with `localStorage`, so tasks remain available after a refresh.
 
+## GitHub Repository
+
+https://github.com/ArajChhetri/Taskflow
+
 ## Features
 
 - Add new tasks with validation so empty tasks cannot be submitted.
