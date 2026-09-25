@@ -31,7 +31,7 @@ No backend, database, external API, authentication, router, or third-party UI li
 ```text
 TaskFlow/
 ├── public/                  # Optional public assets (currently not required)
-├── screenshots/             # Add real app screenshots before final submission
+├── screenshots/             # Application screenshots
 ├── src/
 │   ├── components/
 │   │   ├── Header.jsx
@@ -46,6 +46,7 @@ TaskFlow/
 ├── .gitignore
 ├── index.html
 ├── package.json
+├── package-lock.json
 ├── README.md
 └── vite.config.js
 ```
