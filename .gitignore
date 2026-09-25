@@ -6,3 +6,9 @@ dist/
 .env
 .env.*
 !.env.example
+
+# Local project helper files
+ASSIGNMENT_REQUIREMENTS.md
+GIT_COMMIT_PLAN.md
+TESTING_CHECKLIST.md
+VIVA_CHEAT_SHEET.md
