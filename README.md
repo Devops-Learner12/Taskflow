@@ -141,7 +141,7 @@ The optimized build is generated in the `dist` folder.
 
 ## Author / Student
 
-- **Name:** Add your full name here
+- **Name:** Araj Bhandari Chettri
 - **Course:** React JS Course Project
 - **Project:** TaskFlow - Personal Task Manager
 
