@@ -118,23 +118,20 @@ The optimized build is generated in the `dist` folder.
 - **Conditional rendering:** displays editing mode, validation messages, completed styles, and empty states only when needed.
 - **`localStorage`:** keeps task data after a browser refresh.
 
+
 ## Screenshots
 
-The assignment requires **2-3 screenshots of the real running application**. Do not use mock screenshots.
+### Main Dashboard
 
-Before final submission, place your real images in the `screenshots` folder and update this section, for example:
+![TaskFlow main dashboard](screenshots/taskflow-main.png)
 
-```md
-![TaskFlow desktop view](screenshots/taskflow-desktop.png)
-![TaskFlow completed filter](screenshots/taskflow-completed.png)
+### Completed Tasks Filter
+
+![TaskFlow completed filter](screenshots/taskflow-completed-filter.png)
+
+### Mobile Responsive View
+
 ![TaskFlow mobile view](screenshots/taskflow-mobile.png)
-```
-
-Recommended screenshots:
-
-- Desktop view with several tasks in different categories.
-- Completed filter showing completed tasks.
-- Mobile-width view showing the responsive layout.
 
 ## Known Limitations
 
