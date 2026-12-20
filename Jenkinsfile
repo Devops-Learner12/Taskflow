@@ -8,6 +8,13 @@ pipeline {
             }
         }
 
+        stage('Inspect Workspace') {
+            steps {
+                sh 'pwd'
+                sh 'ls -la'
+            }
+        }
+
         stage('Docker Build') {
             steps {
                 sh 'docker build -t taskflow:v1 .'
